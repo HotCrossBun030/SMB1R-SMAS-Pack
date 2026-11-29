@@ -1,0 +1,10 @@
+{
+    "Normal": {
+        "source": "JungleAlt.mp3",
+        "loop": 0.0
+    },
+    "Hurry": {
+        "source": "JungleAltHurry.mp3",
+        "loop": 0.0
+    }
+}

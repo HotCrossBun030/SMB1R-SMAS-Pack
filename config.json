@@ -5,6 +5,8 @@
 			"Coin Heavens use the Star theme like in NES SMB1.",
 			"Coin Heavens use the Bonus theme like in All-Stars."
 		],
+		"Jungle Theme": "Changes the remix used for Jungle, based on preference.",
+		"Airship Theme": "Changes the remix used for Airship, based on preference.",
 		"Brick Physics": [
 			"Classic Physics only, Hitting Bricks works like it does in All-Stars SMB1.",
 			"Classic Physics only, Hitting Bricks properly works like on the NES."
@@ -29,6 +31,8 @@
 	"options": {
 		"Bonus Alignment": "Widescreen",
 		"Coin Heaven Theme": "Bonus",
+		"Jungle Theme": "Default",
+		"Airship Theme": "Alt",
 		"Brick Physics": "Fixed",
 		"Classic Themes": "Disabled",
 		"Luigi Sprites": "Custom",
@@ -43,6 +47,14 @@
 		"Coin Heaven Theme": [
 			"Star",
 			"Bonus"
+		],
+		"Jungle Theme": [
+			"Default",
+			"Alt"
+		],
+		"Airship Theme": [
+			"Default",
+			"Alt"
 		],
 		"Brick Physics": [
 			"All-Stars",

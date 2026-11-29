@@ -1,1 +1,10 @@
-{"variations": {"source": "Jungle.bgm"}}
+{
+	"variations": {
+		"default": {
+			"config:Jungle Theme": {
+				"Default": {"source": "Jungle.bgm"},			
+				"Alt": {"source": "JungleAlt.bgm"}
+			}
+		}
+	}
+}
