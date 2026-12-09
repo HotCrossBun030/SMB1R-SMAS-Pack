@@ -1,10 +1,10 @@
 {
     "Normal": {
         "source": "AirshipAlt.mp3",
-        "loop": 4.549
+        "loop": 4.003
     },
     "Hurry": {
         "source": "AirshipHurryAlt.mp3",
-        "loop": 4.157
+        "loop": 3.003
     }
 }
